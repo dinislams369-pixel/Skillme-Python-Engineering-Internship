@@ -1,5 +1,19 @@
 # Expense tracker · SkillMe Week 1
 
+## Week 1 task — Read a CSV and summarise it
+
+The first assignment in the SkillMe Python Engineering Internship is to build a command-line program that reads an expense log and answers three questions. How much was spent overall? Which categories accounted for the most spending? Which single purchase cost the most?
+
+Each row in `data/expenses.csv` represents one purchase and records its date, category, description and amount. The program checks the required fields, validates dates and amounts, and uses Python’s `Decimal` type to calculate totals in rupees and paise.
+
+The task practises file handling, loops, dictionaries and functions. A loop visits each purchase, and a dictionary keeps a running total for each category. The monthly report applies the same approach using the year and month as the grouping key.
+
+### What the sample data shows
+
+Food was the largest category at **INR 1,412.00** (28.1% of spending), while the most expensive individual purchase was a **Python textbook** in the Study category. November had the highest monthly total at **INR 1,893.25**. Both the category and monthly reports should add up to the same overall total, which gives you a quick way to check the calculations.
+
+## Program overview
+
 This terminal program summarises 18 fictional expenses in Indian rupees.
 It uses Python 3.8+ and the standard library. No packages are required.
 
